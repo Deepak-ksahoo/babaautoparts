@@ -1,0 +1,9 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer utilities {
+  .garage-card {
+    @apply bg-zinc-900/80 backdrop-blur-md border border-zinc-800 hover:border-amber-500/40 transition-all duration-300;
+  }
+}
